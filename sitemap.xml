@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://quirelet.de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quirelet.de/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quirelet.de/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quirelet.de/"/>
+  </url>
+  <url>
+    <loc>https://quirelet.de/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quirelet.de/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quirelet.de/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quirelet.de/"/>
+  </url>
+  <url>
+    <loc>https://quirelet.de/how-it-works.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quirelet.de/how-it-works.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quirelet.de/de/how-it-works.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quirelet.de/how-it-works.html"/>
+  </url>
+  <url>
+    <loc>https://quirelet.de/de/how-it-works.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quirelet.de/how-it-works.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quirelet.de/de/how-it-works.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quirelet.de/how-it-works.html"/>
+  </url>
+  <url>
+    <loc>https://quirelet.de/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quirelet.de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quirelet.de/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quirelet.de/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://quirelet.de/de/privacy.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://quirelet.de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://quirelet.de/de/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://quirelet.de/privacy.html"/>
+  </url>
+</urlset>
